@@ -1,1 +1,5 @@
 
+.vscode/  # personal editor settings, useless to anyon else
+__pycache__/ #python autogenerate this folder with compiled files chenges constantly
+*.pyc #compiled python bytecode files,auto generated, not actual code
+.env  # this one is critical -if ever store api or passwords here .gitigore prevents them #from being uploaded accidently
