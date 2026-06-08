@@ -1,0 +1,1 @@
+# project1-algerian-forest-fire-prediction
